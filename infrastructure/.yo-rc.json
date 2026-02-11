@@ -1,0 +1,10 @@
+{
+  "generator-jhipster": {
+    "appsFolders": ["auth", "gateway", "marketplace"],
+    "directoryPath": "D:\\pfe\\myApp\\/",
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "NTM1MTI4YWRhMzY5YjBjNDVkOWYxNGZkZmI4Zjk2OWY5ODgyMGM4M2MwMTNjMDNmOGIyMTM0YjcwMDQ4OWNkMzA3YWJiNjdjMTUyYTcxZGI0Yjk4NzhhNjU1N2IwOTEyMjQ3Mg==",
+    "monitoring": "no",
+    "serviceDiscoveryType": "no"
+  }
+}
